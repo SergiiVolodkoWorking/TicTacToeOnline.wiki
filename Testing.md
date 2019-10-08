@@ -1,4 +1,4 @@
 # Approach
-![image](https://user-images.githubusercontent.com/54677730/66413205-d8c83b00-e9ee-11e9-8088-5f222c4b32e9.png)
 
+![image](https://user-images.githubusercontent.com/54677730/66413271-fa292700-e9ee-11e9-96d2-5b8103baa653.png)
 
