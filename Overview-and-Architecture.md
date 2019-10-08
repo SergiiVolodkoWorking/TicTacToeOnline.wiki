@@ -14,5 +14,4 @@ it was not implemented the overall solution looks a bit over-engineered.
 
 ## Distributed Finite State Machine
 
-
-![image](https://user-images.githubusercontent.com/54677730/66417392-c999bb00-e9f7-11e9-9780-2414743e92df.png)
+![image](https://user-images.githubusercontent.com/54677730/66419720-7aa25480-e9fc-11e9-8736-f2efa8b4219e.png)
