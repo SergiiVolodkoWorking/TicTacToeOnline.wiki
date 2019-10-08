@@ -14,9 +14,15 @@ it was not implemented the overall solution looks a bit over-engineered.
 ## Command and query separation
 
 ## Distributed Finite State Machine
-|State|Event|New state|
-|---|---|---|
-|Not started| Start Game | Waiting Result|
+The game state machine was split into the Client and the Server parts.
+Responsibility of the server part
+- Define players turn
+- Apply player moves
+- Define game situation (is there a winner or a draw)
 
+Responsibility of client part
+- Start a game
+- Send player's moves
+- Display current board situation
 
 ![image](https://user-images.githubusercontent.com/54677730/66419720-7aa25480-e9fc-11e9-8736-f2efa8b4219e.png)
