@@ -12,3 +12,7 @@ it was not implemented the overall solution looks a bit over-engineered.
 
 ## Command and query separation
 
+## Distributed Finite State Machine
+
+
+![image](https://user-images.githubusercontent.com/54677730/66417392-c999bb00-e9f7-11e9-9780-2414743e92df.png)
