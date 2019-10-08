@@ -11,6 +11,7 @@ it was not implemented the overall solution looks a bit over-engineered.
 
 ## Client-server separation
 
+![image](https://user-images.githubusercontent.com/54677730/66419720-7aa25480-e9fc-11e9-8736-f2efa8b4219e.png)
 ## Command and query separation
 
 ## Distributed Finite State Machine
@@ -24,5 +25,3 @@ Responsibility of client part
 - Start a game
 - Send player's moves
 - Display current board situation
-
-![image](https://user-images.githubusercontent.com/54677730/66419720-7aa25480-e9fc-11e9-8736-f2efa8b4219e.png)
