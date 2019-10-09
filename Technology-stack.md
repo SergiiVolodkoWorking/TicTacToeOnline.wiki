@@ -17,6 +17,10 @@ https://github.com/HashNuke/heroku-buildpack-elixir
 Upload to Google Drive: 
 https://joeyrobert.org/2016/07/13/artifact-deployment-via-google-drive/
 
+
+This instruction make your phoenix start a React.js page: https://dewetblomerus.com/2018/11/30/react-on-phoenix-1-4.html
+This one enables writing components code in separate files: https://stackoverflow.com/questions/51015685/reactjs-cant-import-component-from-another-file
+
 Flux architecture
 https://medium.com/javascript-scene/10-tips-for-better-redux-architecture-69250425af44
 
