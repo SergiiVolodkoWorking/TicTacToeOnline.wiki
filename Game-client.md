@@ -1,3 +1,5 @@
+# [DRAFT]
+
 Client FSM seems to be a bit complicated because it serves 2 functions:
 - Manage UI state
 - Manage Game state
