@@ -28,3 +28,7 @@ https://medium.com/javascript-scene/10-tips-for-better-redux-architecture-692504
 
 React-Redux working example:
 https://codesandbox.io/s/github/reduxjs/redux/tree/master/examples/todos
+
+Testing. Test data generation
+Faker: https://github.com/elixirs/faker/blob/master/USAGE.md
+Blacksmith: https://github.com/batate/blacksmith
