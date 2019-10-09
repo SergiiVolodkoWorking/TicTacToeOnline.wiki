@@ -1,4 +1,8 @@
+# [DRAFT]
+
+
 ### API
+
 | Endpoint | Request | Response |
 |---|---|---|
 | /start_game | POST `{ game_id: new_id }` | 200 Json with `game_id` and `board` of newly created round |
