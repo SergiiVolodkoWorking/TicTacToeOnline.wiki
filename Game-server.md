@@ -5,6 +5,7 @@
 | /game/{game_id} | GET | 200 Json with current round complete state |
 | /make_move/{game_id}| PUT <br/>`{ taken_space: player's move space index }`| 200 Json with `game_id` | 
 
+## Make move
 ### Initial idea for multiplayer
 ![image](https://user-images.githubusercontent.com/54677730/66429775-a9c2c100-ea10-11e9-9b27-494ff7bcfb3b.png)
 Playing swapping players and applying this same logic
