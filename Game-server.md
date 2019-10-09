@@ -5,9 +5,9 @@
 
 | Endpoint | Request | Response |
 |---|---|---|
-| /start_game | POST `{ game_id: new_id }` | 200 Json with `game_id` and `board` of newly created round |
+| /start_game | POST`{ game_id: new_id }` | 200 Json with `game_id` and `board` of newly created round |
 | /game/{game_id} | GET | 200 Json with current round complete state |
-| /make_move/{game_id}| PUT <br/>`{ taken_space: player's move space index }`| 200 Json with `game_id` | 
+| /make_move/{game_id}| PUT<br/>`{ taken_space: player's move space index }`| 200 Json with `game_id` | 
 
 Routing is defined in `/tictactoe_web/router.ex`
 So in case of adding new endpoints, this file must  be also extended.
