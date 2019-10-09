@@ -16,3 +16,9 @@ https://github.com/HashNuke/heroku-buildpack-elixir
 
 Upload to Google Drive: 
 https://joeyrobert.org/2016/07/13/artifact-deployment-via-google-drive/
+
+Flux architecture
+https://medium.com/javascript-scene/10-tips-for-better-redux-architecture-69250425af44
+
+React-Redux working example:
+https://codesandbox.io/s/github/reduxjs/redux/tree/master/examples/todos
